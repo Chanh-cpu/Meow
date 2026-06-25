@@ -1,0 +1,116 @@
+body {
+    background-color: #ffe6e6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    justify-content: left;
+    align-items: left;
+}
+i{
+    font-size: 20px;
+    color: #ff0c7a;
+    font-style: italic;
+}
+.container {
+    background-color: #be8bbe;
+    justify-content: left;
+    align-items: left;
+    border-radius: 10px;
+    max-width: 223px;
+    width: 110%;
+    margin-left:00px;
+    margin-right: 33px;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+.selection-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 30px; /* Khoảng cách giữa 2 hộp */
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Định dạng chung cho cả 2 hộp lựa chọn */
+.option-container {
+  flex: 1;
+  background-color: #ffffff;
+  border: 2px solid #e0e0e0;
+  border-radius: 16px;
+  padding: 30px;
+  text-align: center;
+  position: relative;
+  transition: all 0.3s ease; /* Tạo hiệu ứng mượt mà khi rê chuột */
+  cursor: pointer;
+}
+
+/* Hiệu ứng phóng to và đổ bóng khi rê chuột vào */
+.option-container:hover {
+  transform: translateY(-8px); /* Nhấc hộp lên cao một chút */
+  border-color: #3498db;
+  box-shadow: 0 10px 30px rgba(52, 152, 219, 0.2);
+}
+
+/* Làm nổi bật riêng cho Lựa chọn 2 (Premium) nếu muốn */
+.option-container.premium {
+  border-color: #2ecc71; /* Viền màu xanh lá */
+}
+.option-container.premium:hover {
+  box-shadow: 0 10px 30px rgba(46, 204, 113, 0.2);
+}
+.badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #333;
+  color: white;
+  padding: 4px 12px;
+  font-size: 12px;
+  border-radius: 20px;
+}
+.option-container.premium .badge {
+  background-color: #2ecc71;
+}
+
+.price {
+  font-size: 36px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+.price span {
+  font-size: 14px;
+  color: #777;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 30px 0;
+  color: #555;
+  line-height: 2;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.option-container:hover .btn {
+  background-color: #3498db;
+}
+.option-container.premium:hover .btn {
+  background-color: #2ecc71;
+}
+@media (max-width: 600px) {
+  .selection-wrapper {
+    flex-direction: column;
+    gap: 40px;
+  }
+}
